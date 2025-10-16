@@ -581,3 +581,5 @@ const styles = StyleSheet.create({
     lineHeight: 18,
   },
 });
+
+// Component for displaying the user's profile and gym-related information. // It integrates with Supabase to fetch and manage user data, workout schedules, and community interactions. //
